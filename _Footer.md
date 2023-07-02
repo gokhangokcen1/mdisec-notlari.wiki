@@ -1,0 +1,1 @@
+[0x1 SQL Injection notlarına git](https://github.com/gokhangokcen1/mdisec-notlari/wiki/0x1-SQL-Injection) --------------------------------------------------------------- [0x3 Session'ı ve CSRF Zafiyetini Anlamak & SameSite Cookie Önlemi notlarına git](https://github.com/gokhangokcen1/mdisec-notlari/wiki/0x3-Session'%C4%B1-ve-CSRF-Zafiyetini-Anlamak-&-SameSite-Cookie-%C3%96nlemi)
