@@ -650,7 +650,7 @@ SELECT * FROM users WHERE id = '1''';
 
 ***
 
-## Boolen-Based SQLi / Blind SQLi 
+## BOOLEAN-BASED SQL INJECTION / BLIND SQL INJECTION
 
 Backend kodumuz şu şekilde olursa neler değişir?
 
@@ -820,7 +820,7 @@ SUBSTRING(
 
 ***
 
-## Time Based SQLi
+## TIME BASED SQL INJECTION
 
 Kodumuzu biraz daha değiştirelim. 
 
