@@ -1,1 +1,1 @@
-Welcome to the mdisec-notlari wiki!
+## Mehmet Ince'nin Twitch kanalından yaptığı eğitimlerin notlarını burada toparlıyorum.
