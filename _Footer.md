@@ -1,1 +1,1 @@
-a
+MDISEC twitch kanalındaki siber güvenlik eğitimlerinin notları
