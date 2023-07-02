@@ -1,0 +1,1 @@
+## Mehmet D. İnce'nin Twitch yayınlarındaki eğitimlerden çıkardığım notları burada topluyorum.
