@@ -1,0 +1,1 @@
+# 0x2 IDOR (Insecure Direct Object Reference)
