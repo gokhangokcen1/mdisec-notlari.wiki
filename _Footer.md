@@ -1,1 +1,1 @@
-MDISEC twitch kanalındaki siber güvenlik eğitimlerinin notları
+`MDISEC` twitch kanalındaki siber güvenlik eğitimlerinin notları
