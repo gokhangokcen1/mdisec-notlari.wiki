@@ -1,1 +1,0 @@
-[Bir önceki not](https://github.com/gokhangokcen1/mdisec-notlari/wiki/0x1-SQL-Injection)  [Bir sonraki not](https://github.com/gokhangokcen1/mdisec-notlari/wiki/0x3-Session'%C4%B1-ve-CSRF-Zafiyetini-Anlamak-&-SameSite-Cookie-%C3%96nlemi)
