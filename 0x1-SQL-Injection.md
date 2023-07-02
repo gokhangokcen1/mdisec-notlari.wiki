@@ -929,4 +929,3 @@ SELECT * FROM haberler WHERE id :id
 Senin datalarının data olarak kalması gerekiyor, sorgu olarak iş görmeye başlarsa sqli ortaya çıkıyor. Payload’ların semantic analizi geçemiyor olması gerekiyor.
 
 
-
